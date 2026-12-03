@@ -9,6 +9,7 @@ import Footer from "./components/footer";
 import Welcome from "./pages/welcome";
 import Forget from "./pages/forgetpass";
 import Menupage from "./pages/menupage";
+import FamousPage from "./pages/famouspage";
 
 function App() {
   // useEffect(() => {
@@ -48,6 +49,7 @@ function App() {
         <Route path="/welcome" element={<Welcome/>} />
         <Route path="/forgetpass" element={<Forget />} />
         <Route path="/menupage" element={<Menupage/>} />
+        <Route path="/famouspage" element={<FamousPage/>} />
         
       </Routes>
 

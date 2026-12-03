@@ -4,48 +4,59 @@ function Hero() {
   const navigate = useNavigate();
 
   return (
-    <section className="hero relative bg-[url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4')] bg-cover bg-center bg-no-repeat min-h-screen mt-2">
-      <div className="absolute inset-0 bg-black/60"></div>
-      <div className="hero-content relative z-10 flex flex-col items-center justify-center text-center text-white px-6 py-10">
-        <h1 className="text-4xl p-4 italic text-center font-bold text-white">
+    <section className="hero relative bg-[url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4')] bg-cover bg-center bg-no-repeat min-h-screen mt-2 flex items-center justify-center">
+
+      {/* Background Overlay */}
+      <div className="absolute inset-0 bg-black/65"></div>
+
+      {/* Hero Content */}
+      <div className="hero-content relative z-10 flex flex-col items-center justify-center text-center text-white px-5 py-16 max-w-5xl mx-auto">
+
+        <h1 className="text-4xl sm:text-5xl md:text-7xl p-4 italic font-extrabold text-white drop-shadow-2xl hover:text-orange-400 transition-all duration-300">
           Welcome to Our Restaurant
         </h1>
 
-        <p className="text-2xl font-bold text-center text-white mt-4">
+        <p className="text-xl sm:text-2xl md:text-3xl font-bold mt-6 text-orange-300">
           Enjoy the best food in town!
         </p>
 
-        <p className="text-2xl font-bold text-center text-white mt-4">
+        <p className="text-lg sm:text-xl md:text-2xl font-semibold mt-5">
           Good food. Good mood. Great memories!
         </p>
 
-        <p className="text-2xl font-bold text-center text-white mt-2">
+        <p className="text-lg sm:text-xl md:text-2xl font-semibold mt-4">
           Your seat at the table is waiting for you!
         </p>
 
-        <p className="text-2xl font-bold text-center text-white mt-2">
+        <p className="text-lg sm:text-xl md:text-2xl font-semibold mt-4">
           We don't just cook food; we create edible art!
         </p>
 
-        <p className="text-2xl font-bold text-center text-white mt-2">
+        <p className="text-lg sm:text-xl md:text-2xl font-semibold mt-4">
           Craving something delicious? We've got you covered!
         </p>
 
-        <button
-          onClick={() => navigate("/menupage")}
-          className="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded mt-12"
-        >
-          Explore our menu
-        </button>
+        {/* Buttons */}
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-5 mt-12">
+
+          <button
+            onClick={() => navigate("/menupage")}
+            className="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-full shadow-xl hover:scale-110 hover:shadow-orange-500/40 transition-all duration-300 w-64"
+          >
+            Explore our menu
+          </button>
+
+          <button
+            onClick={() => navigate("/famouspage")}
+            className="bg-white hover:bg-orange-500 text-orange-600 hover:text-white font-bold py-4 px-8 rounded-full shadow-xl hover:scale-110 transition-all duration-300 w-64"
+          >
+            Explore Our Famous Food Dishesh
+          </button>
+
+        </div>
+
       </div>
 
-      {/* <div className="hero-image">
-        <img
-          style={{ width: "100%", height: "400px", objectFit: "cover" }}
-          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
-          alt="Restaurant Interior"
-        />
-      </div> */}
     </section>
   );
 }
