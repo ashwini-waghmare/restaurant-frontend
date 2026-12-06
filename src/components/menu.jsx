@@ -43,7 +43,7 @@ function FamousPage() {
     <div className="bg-orange-50 py-14 px-6">
 
       <h2 className="text-5xl md:text-6xl font-extrabold text-center italic text-orange-600">
-        Our Famous Dishes
+        Visit Our Dishes
       </h2>
 
       <p className="text-center text-gray-600 text-lg mt-4 mb-12">

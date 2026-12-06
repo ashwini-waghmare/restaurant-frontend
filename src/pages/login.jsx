@@ -31,6 +31,7 @@ function Login() {
 
       if (response.ok){
         alert(data.message);
+        localStorage.setItem("token",data.token);
         navigate("/welcome");
       }else{
         alert(data.message);
@@ -39,7 +40,6 @@ function Login() {
       console.error("login error", error);
       alert("Something went wrong. Please try again later.");
     }
-    navigate("/welcome");
   };
 
   const foregetpass = (e) => {
