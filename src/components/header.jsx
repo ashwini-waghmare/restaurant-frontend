@@ -5,7 +5,7 @@ function Header() {
 
       {/* Logo / Name */}
       <h2 className="text-3xl font-extrabold italic text-orange-400 hover:text-orange-300 transition-all duration-300 cursor-pointer">
-        Ashwini Waghmare
+        Royal Bites ✨
       </h2>
 
       {/* Navigation */}

@@ -78,8 +78,8 @@ function Signup() {
 
           <label type="text">Password:</label>
           <input
-            type="email"
-            placeholder="Enter Email"
+            type="password"
+            placeholder="Enter password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             required
