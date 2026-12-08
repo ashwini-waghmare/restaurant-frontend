@@ -1,3 +1,4 @@
+import { Navigate } from "react-router-dom";
 
 function Header() {
   return (
@@ -12,14 +13,10 @@ function Header() {
       <nav className="flex flex-wrap justify-center items-center gap-3 sm:gap-6 mt-5 md:mt-0">
 
         <a
-          href="/home"
-          onClick={(e) => {
-            e.preventDefault();
-            window.scrollTo({ top: 0, behavior: "smooth" });
-          }}
+          href="/aboutus"
           className="text-white text-lg font-semibold px-4 py-2 rounded-full hover:bg-orange-500 hover:text-white transition-all duration-300"
         >
-          Home
+          About Us
         </a>
 
         <a

@@ -1,7 +1,7 @@
 
 function Footer() {
   return (
-    <footer className="bg-gradient-to-r from-gray-950 via-gray-800 to-gray-950 text-white mt-8 pt-12 pb-6 px-6">
+    <footer className="mt-2 bg-gradient-to-r from-gray-950 via-gray-800 to-gray-950 text-white mt-8 pt-12 pb-6 px-6">
 
       <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 text-center">
 

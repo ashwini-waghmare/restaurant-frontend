@@ -4,7 +4,7 @@ function Hero() {
   const navigate = useNavigate();
 
   return (
-    <section className="hero relative bg-[url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4')] bg-cover bg-center bg-no-repeat min-h-screen mt-0 flex items-start justify-center">
+    <section className="hero relative bg-[url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4')] bg-cover bg-center bg-no-repeat min-h-screen mt-0 flex items-start justify-center mt-2">
 
       {/* Background Overlay */}
       <div className="absolute inset-0 bg-black/65"></div>
@@ -42,8 +42,12 @@ function Hero() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-5 mt-12">
 
           <button
-            onClick={() => navigate("/menupage")}
-            className="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-full shadow-xl hover:scale-110 hover:shadow-orange-500/40 transition-all duration-300 w-64"
+            onClick={() => {
+              document.getElementById("menu-section")?.scrollIntoView({
+                behavior: "smooth",
+              })
+            }}
+            className="bg-orange-500 hover: bg-orange-600 text-white font-bold py-4 px-8 rounded-full shadow-xl hover:scale-110 hover:shadow-orange-500/40 transition-all duration-300 w-64"
           >
             Explore our menu
           </button>
